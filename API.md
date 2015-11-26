@@ -1,16 +1,17 @@
 # WAYA API Endpoints
-#### Request seed information
-A client may request the seed information localized before being able to show available seed information (roles, countries, cities) to users. 
 
-**Request for showing all available seed information localized**
+#### Request roles information
+A client may request the roles information localized before being able to show available roles to users.
+
+**Request for showing all available roles localized**
 
 ```
-https://[host]:[port]/api/:locale/v1/seeds
+https://[host]:[port]/api/:locale/v1/roles
 ```
 
 ### Example
 ```
-/api/en/v1/seeds
+/api/en/v1/roles
 ```
 
 **Response for a seed query:**
@@ -41,7 +42,30 @@ https://[host]:[port]/api/:locale/v1/seeds
                 "name": "just_arrived",
                 "key": "just_arrived_key"
             }
-        },
+        }
+    ]
+}
+```
+
+#### Request countries and cities
+A client may request the countries and cities localized before being able to show available countries and cities to users.
+
+**Request for showing all available country and city information localized**
+
+```
+https://[host]:[port]/api/:locale/v1/countries?include=cities
+```
+
+### Example
+```
+/api/en/v1/countries?include=cities
+```
+
+**Response for a countries and cities query:**
+
+```javascript
+{
+    "data": [
         {
             "id": "uuid-1",
             "type": "country",

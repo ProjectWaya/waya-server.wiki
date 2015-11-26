@@ -89,7 +89,7 @@ https://[host]:[port]/api/en/v1/points_of_interest?filter[country]=France&filter
                 "tags": {
                     "data": [
                         {
-                            "id": "1,
+                            "id": "1",
                             "type": "tag"
                         },
                         {

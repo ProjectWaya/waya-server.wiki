@@ -241,7 +241,7 @@ https://[host]:[port]/api/:locale/v1/points_of_interest?filter[country]=:country
                     "office@domain.at",
                     "office2@domain.at"
                 ],
-                "webaddress": "http://maybekhlinz.at"
+                "web_address": "http://maybekhlinz.at"
             },
             "relationships": {
                 "city": {

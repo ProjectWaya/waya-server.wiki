@@ -67,7 +67,6 @@ Model to represent a city.
 Description of the fields:
 
 - **country_id**: Foreign key of the country the city belongs to.
-- **zip_code**: Self-explanatory
 - **key**: Identifier of the localized string to be used for the frontend.
 
 

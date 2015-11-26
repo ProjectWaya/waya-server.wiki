@@ -96,4 +96,10 @@ Description of the fields:
 
 ## Current DB Model
 
-TODO
+The current prototype contains only some of the proposed models (for simplicity reasons) which are:
+
+- cities
+- countries
+- points_of_interest
+- tags
+- user_statuses

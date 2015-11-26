@@ -24,8 +24,8 @@ https://[host]:[port]/api/en/v1/points_of_interest?filter[country]=France&filter
             "type": "point_of_interest",
             "attributes": {
                 "name": "KH Linz",
-                "lat": 1,
-                "long": 1,
+                "latitude": 1,
+                "longitude": 1,
                 "description": "Unfallkrankenhaus in Linz",
                 "address": "KH-Strasse 21, 4020 Linz",
                 "city": "Linz",
@@ -35,7 +35,7 @@ https://[host]:[port]/api/en/v1/points_of_interest?filter[country]=France&filter
                     "+4310000000",
                     "+43664000000"
                 ],
-                "openhours": {
+                "opening_hours": {
                     "mo": [
                         {
                             "from": 8,
@@ -89,11 +89,11 @@ https://[host]:[port]/api/en/v1/points_of_interest?filter[country]=France&filter
                 "tags": {
                     "data": [
                         {
-                            "id": "1",
+                            "id": "1,
                             "type": "tag"
                         },
                         {
-                            "id": "1",
+                            "id": "2",
                             "type": "tag"
                         }
                     ]

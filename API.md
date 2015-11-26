@@ -144,7 +144,8 @@ https://[host]:[port]/api/:locale/v1/countries?include=cities
             "id": "1",
             "attributes": {
                 "name": "Linz",
-                "key": "linz_key"
+                "key": "linz_key",
+                "zip_code": "4040"
             }
         },
         {
@@ -152,7 +153,8 @@ https://[host]:[port]/api/:locale/v1/countries?include=cities
             "id": "2",
             "attributes": {
                 "name": "Pasching",
-                "key": "pasching_key"
+                "key": "pasching_key",
+                "zip_code": "4061"
             }
         }
     ]

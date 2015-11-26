@@ -8,7 +8,7 @@ A client may request the seed information localized before being able to show av
 https://[host]:[port]/api/:locale/v1/seeds
 ```
 
-***Example
+### Example
 ```
 /api/en/v1/seeds
 ```
@@ -94,7 +94,7 @@ A client may request a set of points of interest for a specific filter, without 
 https://[host]:[port]/api/:locale/v1/points_of_interest?filter[country]=:country_id&filter[city]=city_id&filter[tag]=:tag_id
 ```
 
-***Example
+### Example
 ```
 /api/en/v1/points_of_interest?filter[country]=12&filter[city]=13&filter[tag]=shelter
 ```

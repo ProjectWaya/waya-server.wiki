@@ -1,17 +1,102 @@
 # WAYA API Endpoints
+#### Request seed information
+A client may request the seed information localized before being able to show available seed information (roles, countries, cities) to users. 
 
-#### Request locations
+**Request for showing all available seed information localized**
+
+```
+https://[host]:[port]/api/:locale/v1/seeds
+```
+
+***Example
+```
+/api/en/v1/seeds
+```
+
+**Response for a seed query:**
+
+```javascript
+{
+    "data": [
+        {
+            "id": "uuid-1",
+            "type": "role",
+            "attributes": {
+                "name": "asylum_seeker",
+                "key": "asylum_seeker_key"
+            }
+        },
+        {
+            "id": "uuid-2",
+            "type": "role",
+            "attributes": {
+                "name": "refugee",
+                "key": "refugee_key"
+            }
+        },
+        {
+            "id": "uuid-3",
+            "type": "role",
+            "attributes": {
+                "name": "just_arrived",
+                "key": "just_arrived_key"
+            }
+        },
+        {
+            "id": "uuid-1",
+            "type": "country",
+            "attributes": {
+                "name": "Austria",
+                "key": "country_at"
+            },
+            "relationships": {
+                "cities": {
+                    "data": [
+                        {
+                            "id": "1",
+                            "type": "city"
+                        },
+                        {
+                            "id": "2",
+                            "type": "city"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "included": [
+        {
+            "type": "city",
+            "id": "1",
+            "attributes": {
+                "name": "Linz",
+                "key": "linz_key"
+            }
+        },
+        {
+            "type": "city",
+            "id": "2",
+            "attributes": {
+                "name": "Pasching",
+                "key": "pasching_key"
+            }
+        }
+    ]
+}
+```
+
+#### Request points of interests
 A client may request a set of points of interest for a specific filter, without any authentication etc.
-
-**Request for showing all points of interest for a given role, city and country:**
-
-```
-/api/en/v1/points_of_interest?filter[country]=France&filter[city]=Paris
-```
 
 **Request for showing all locations for a given role, city, country, main- and subcategory:**
 ```
-https://[host]:[port]/api/en/v1/points_of_interest?filter[country]=France&filter[city]=Paris&filter[tag]=Shelter
+https://[host]:[port]/api/:locale/v1/points_of_interest?filter[country]=:country_id&filter[city]=city_id&filter[tag]=:tag_id
+```
+
+***Example
+```
+/api/en/v1/points_of_interest?filter[country]=12&filter[city]=13&filter[tag]=shelter
 ```
 
 **Response for a locations query:**

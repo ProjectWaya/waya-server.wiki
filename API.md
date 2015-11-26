@@ -21,7 +21,7 @@ https://[host]:[port]/api/v1/en/points_of_interest?filter[role]=asylum&filter[co
     "data": [
         {
             "id": "uuid-1",
-            "type": "poi",
+            "type": "point_of_interest",
             "attributes": {
                 "name": "KH Linz",
                 "lat": 1,

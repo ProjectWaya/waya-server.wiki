@@ -15,7 +15,6 @@
   <graph edgedefault="directed" id="G">
     <data key="d0"/>
     <node id="n0">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.big_entity">
           <y:Geometry height="128.0" width="80.0" x="1233.0" y="187.60000000000005"/>
@@ -41,7 +40,6 @@ updated_at<y:LabelModel>
       </data>
     </node>
     <node id="n1">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.big_entity">
           <y:Geometry height="178.0" width="121.0" x="424.0" y="187.60000000000002"/>
@@ -70,7 +68,6 @@ updated_at<y:LabelModel>
       </data>
     </node>
     <node id="n2">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.big_entity">
           <y:Geometry height="136.0" width="80.0" x="828.5" y="309.1000000000001"/>
@@ -96,7 +93,6 @@ created_by<y:LabelModel>
       </data>
     </node>
     <node id="n3">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.big_entity">
           <y:Geometry height="178.0" width="154.0" x="791.5" y="599.6000000000001"/>
@@ -126,7 +122,6 @@ enabled<y:LabelModel>
       </data>
     </node>
     <node id="n4">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.relationship">
           <y:Geometry height="56.0" width="90.0" x="1228.0" y="599.6000000000001"/>
@@ -146,7 +141,6 @@ enabled<y:LabelModel>
       </data>
     </node>
     <node id="n5">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.relationship">
           <y:Geometry height="56.0" width="90.0" x="439.49999999999994" y="599.6000000000001"/>
@@ -166,7 +160,6 @@ enabled<y:LabelModel>
       </data>
     </node>
     <node id="n6">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.relationship">
           <y:Geometry height="56.0" width="90.0" x="823.5" y="187.60000000000005"/>
@@ -186,7 +179,6 @@ enabled<y:LabelModel>
       </data>
     </node>
     <node id="n7">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.big_entity">
           <y:Geometry height="90.0" width="80.0" x="170.0" y="428.60000000000014"/>
@@ -208,7 +200,6 @@ key<y:LabelModel>
       </data>
     </node>
     <node id="n8">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.big_entity">
           <y:Geometry height="90.0" width="80.0" x="170.0" y="187.60000000000002"/>
@@ -232,7 +223,6 @@ key<y:LabelModel>
       </data>
     </node>
     <node id="n9">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.relationship">
           <y:Geometry height="56.0" width="90.0" x="165.0" y="325.1000000000001"/>
@@ -252,7 +242,6 @@ key<y:LabelModel>
       </data>
     </node>
     <node id="n10">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.relationship">
           <y:Geometry height="56.0" width="90.0" x="292.0" y="187.60000000000002"/>
@@ -272,7 +261,6 @@ key<y:LabelModel>
       </data>
     </node>
     <node id="n11">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.relationship">
           <y:Geometry height="56.0" width="90.0" x="823.5" y="494.35000000000014"/>
@@ -292,7 +280,6 @@ key<y:LabelModel>
       </data>
     </node>
     <node id="n12">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.relationship">
           <y:Geometry height="56.0" width="90.0" x="641.75" y="309.6"/>
@@ -312,7 +299,6 @@ key<y:LabelModel>
       </data>
     </node>
     <node id="n13">
-      <data key="d5"/>
       <data key="d6">
         <y:GenericNode configuration="com.yworks.entityRelationship.relationship">
           <y:Geometry height="56.0" width="90.0" x="1005.25" y="309.1000000000001"/>
@@ -323,6 +309,27 @@ key<y:LabelModel>
             </y:LabelModel>
             <y:ModelParameter>
               <y:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </y:ModelParameter>
+          </y:NodeLabel>
+          <y:StyleProperties>
+            <y:Property class="java.lang.Boolean" name="y.view.ShadowNodePainter.SHADOW_PAINTING" value="true"/>
+          </y:StyleProperties>
+        </y:GenericNode>
+      </data>
+    </node>
+    <node id="n14">
+      <data key="d6">
+        <y:GenericNode configuration="com.yworks.entityRelationship.big_entity">
+          <y:Geometry height="90.0" width="100.0" x="170.0" y="599.6000000000001"/>
+          <y:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <y:BorderStyle color="#000000" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.yworks.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="17.96875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="85.01171875" x="7.494140625" y="4.0">user-statuses</y:NodeLabel>
+          <y:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.yworks.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="31.9375" modelName="custom" textColor="#000000" visible="true" width="25.43359375" x="2.0" y="29.96875">id
+key<y:LabelModel>
+              <y:ErdAttributesNodeLabelModel/>
+            </y:LabelModel>
+            <y:ModelParameter>
+              <y:ErdAttributesNodeLabelModelParameter/>
             </y:ModelParameter>
           </y:NodeLabel>
           <y:StyleProperties>
@@ -351,7 +358,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e1" source="n3" target="n5">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="24.699999999999932" sy="-63.95707283121351" tx="2.3706702528203323" ty="-2.957072831213509"/>
@@ -370,7 +376,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e2" source="n4" target="n0">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="1.955748527732112" sy="1.9105087931048388" tx="1.955748527732112" ty="-5.2000000000000455"/>
@@ -389,7 +394,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e3" source="n5" target="n1">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="2.3706702528203323" sy="-2.957072831213509" tx="2.3706702528202754" ty="-39.60000000000002"/>
@@ -408,7 +412,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e4" source="n1" target="n6">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="1.3115862068965498" sy="-58.92424427860644" tx="0.1621968913117371" ty="2.0757557213935343"/>
@@ -427,7 +430,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e5" source="n6" target="n0">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.1621968913117371" sy="2.0757557213935343" tx="6.7999999999999545" ty="-33.924244278606466"/>
@@ -446,7 +448,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e6" source="n0" target="n0">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
@@ -468,7 +469,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e7" source="n8" target="n9">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -487,7 +487,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e8" source="n9" target="n7">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -506,7 +505,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e9" source="n1" target="n10">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="3.4333333333332803" sy="-60.010164393915545" tx="0.22897836424903062" ty="0.9898356060844549"/>
@@ -525,7 +523,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e10" source="n10" target="n8">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.22897836424903062" sy="0.9898356060844549" tx="-2.066666666666663" ty="-16.010164393915545"/>
@@ -544,7 +541,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e11" source="n3" target="n11">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -563,7 +559,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e12" source="n11" target="n2">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
@@ -582,7 +577,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e13" source="n2" target="n12">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="3.0" sy="-35.25794930382011" tx="-1.1102242056408613" ty="4.242050696179945"/>
@@ -601,7 +595,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e14" source="n12" target="n1">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="-1.1102242056408613" sy="4.242050696179945" tx="-2.0" ty="65.24205069617994"/>
@@ -620,7 +613,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e15" source="n2" target="n13">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="9.0" sy="-40.0" tx="0.0" ty="0.0"/>
@@ -639,7 +631,6 @@ key<y:LabelModel>
       </data>
     </edge>
     <edge id="e16" source="n0" target="n13">
-      <data key="d9"/>
       <data key="d10">
         <y:PolyLineEdge>
           <y:Path sx="15.5" sy="-7.600000000000051" tx="0.0" ty="0.0"/>

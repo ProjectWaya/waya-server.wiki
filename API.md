@@ -70,6 +70,7 @@ https://[host]:[port]/api/:locale/v1/user_statuses
             "type": "user_status",
             "attributes": {
                 "name": "asylum_seeker",
+                "description": "some description",
                 "key": "asylum_seeker_key"
             }
         },
@@ -78,6 +79,7 @@ https://[host]:[port]/api/:locale/v1/user_statuses
             "type": "user_status",
             "attributes": {
                 "name": "refugee",
+                "description": "some description",
                 "key": "refugee_key"
             }
         },
@@ -86,6 +88,7 @@ https://[host]:[port]/api/:locale/v1/user_statuses
             "type": "user_status",
             "attributes": {
                 "name": "just_arrived",
+                "description": "some description",
                 "key": "just_arrived_key"
             }
         }

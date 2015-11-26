@@ -28,20 +28,48 @@ https://[host]:[port]/api/:locale/v1/tags
             "id": "1",
             "type": "tag",
             "attributes": {
+                "category": "main_category",
                 "sortno": "1",
-                "parent_id": "0",
                 "name": "tag name 1",
                 "description": "some localized descriptione"
+            },
+            "relationships": {
+                "parent_tag": {
+                    "data": null
+                }
             }
         },
         {
             "id": "2",
             "type": "tag",
             "attributes": {
-                "sortno": "3",
-                "parent_id": "1",
-                "name": "tag name 2",
+                "category": "sub_category",
+                "sortno": "1",
+                "name": "tag name 1",
                 "description": "some localized descriptione"
+            },
+            "relationships": {
+                "parent_tag": {
+                    "data": {
+                        "id": "1",
+                        "type": "tag"
+                    }
+                }
+            }
+        },
+        {
+            "id": "3",
+            "type": "tag",
+            "attributes": {
+                "category": "tag",
+                "sortno": "1",
+                "name": "tag name 1",
+                "description": "some localized descriptione"
+            },
+            "relationships": {
+                "parent_tag": {
+                    "data": null
+                }
             }
         }
     ]

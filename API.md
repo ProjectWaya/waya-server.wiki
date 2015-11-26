@@ -1,5 +1,51 @@
 # WAYA API Endpoints
 
+#### Request tags information
+A client may request the tags information localized.
+A tag has a parent id, which can have following values:
+null: only a tag, not a main_category or sub_category, so also has no parent_id
+0: tag is a main_category, does have the root parent_id of 0
+some id: tag is a sub_category and has the id of its parent tag as id
+
+**Request for showing all available tags**
+
+```
+https://[host]:[port]/api/:locale/v1/tags
+```
+
+### Example
+```
+/api/en/v1/tags
+```
+
+**Response for a tag query:**
+
+```javascript
+{
+    "data": [
+        {
+            "id": "1",
+            "type": "tag",
+            "attributes": {
+                "sortno": "1",
+                "parent_id": "0",
+                "name": "tag name 1",
+                "description": "some localized descriptione"
+            }
+        },
+        {
+            "id": "2",
+            "type": "tag",
+            "attributes": {
+                "sortno": "3",
+                "parent_id": "1",
+                "name": "tag name 2",
+                "description": "some localized descriptione"
+            }
+        }
+    ]
+}
+```
 #### Request roles information
 A client may request the roles information localized before being able to show available roles to users.
 

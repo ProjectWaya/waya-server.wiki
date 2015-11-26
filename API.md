@@ -6,12 +6,12 @@ A client may request a set of points of interest for a specific filter, without 
 **Request for showing all points of interest for a given role, city and country:**
 
 ```
-/api/v1/en/points_of_interest?filter[role]=asylum&filter[country]=France&filter[city]=Paris
+/api/en/v1/points_of_interest?filter[role]=asylum&filter[country]=France&filter[city]=Paris
 ```
 
 **Request for showing all locations for a given role, city, country, main- and subcategory:**
 ```
-https://[host]:[port]/api/v1/en/points_of_interest?filter[role]=asylum&filter[country]=France&filter[city]=Paris&filter[tag]=Shelter
+https://[host]:[port]/api/en/v1/points_of_interest?filter[role]=asylum&filter[country]=France&filter[city]=Paris&filter[tag]=Shelter
 ```
 
 **Response for a locations query:**

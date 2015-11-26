@@ -2,11 +2,7 @@
 
 #### Request tags information
 A client may request the tags information localized.
-A tag has a parent id, which can have following values:
-
-* `null`: only a tag, not a main_category or sub_category, so also has no parent_id
-* `0`: tag is a main_category, does have the root parent_id of 0
-* `<some-id>`: tag is a sub_category and has the id of its parent tag as id
+A tag can have a relationship to a parent_tag if it is a subcategory. The attribute category describes whether the tag is a main_category, sub_category or a tag.
 
 **Request for showing all available tags**
 

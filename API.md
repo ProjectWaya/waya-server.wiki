@@ -120,7 +120,7 @@ https://[host]:[port]/api/:locale/v1/points_of_interest?filter[country]=:country
 
 ### Example
 ```
-/api/en/v1/points_of_interest?filter[country]=12&filter[city]=13&filter[tag]=shelter
+/api/en/v1/points_of_interest?filter[country]=12&filter[city]=13&filter[tag]=shelter&include=tags
 ```
 
 **Response for a locations query:**
@@ -225,7 +225,7 @@ https://[host]:[port]/api/:locale/v1/points_of_interest?filter[country]=:country
             "id": "2",
             "attributes": {
                 "name": "Woman",
-                "key": "translationkey_woman",
+                "key": "translation_key_woman",
                 "description": "some tag desc"
             }
         }

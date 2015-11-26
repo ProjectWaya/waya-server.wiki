@@ -5,7 +5,7 @@ This page covers the current and proposed database models.
 
 ## Proposal for DB Model
 
-![ ](erd_proposal.png  "Proposal")
+![ ](erd_proposal.png  "Proposal for DB Model")
 
 
 ### tags
@@ -95,6 +95,8 @@ Description of the fields:
 
 
 ## Current DB Model
+
+![ ](erd_prototype.png  "Current DB Model")
 
 The current prototype contains only some of the proposed models (for simplicity reasons) which are:
 

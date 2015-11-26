@@ -1,8 +1,12 @@
 This page covers the current and proposed database models.
 
+
+
+
 ## Proposal for DB Model
 
 ![ ](erd_proposal.png  "Proposal")
+
 
 ### tags
 
@@ -18,6 +22,7 @@ Description of the fields:
 - **key**: Identifier of the localized string to be used for the frontend.
 - **sortno**: This field helps to define a certain sort order used in the frontend.
 
+
 ### points_of_interest
 
 Points of interest are locations which can be represented on a map and can be mapped to multiple tags.
@@ -30,6 +35,7 @@ Description of the fields:
 - **contact**: Contact information (e.g. phone, email, website, ...). Could also be separated into another table.
 - **opening_hours**: Freely definable text to inform about opening hours of the POI.
 
+
 ### descriptions
 
 Descriptions are localized text parts which can be used either for categories (tags) or point of interests.
@@ -38,6 +44,7 @@ Description of the fields:
 
 - **lang_code**: Defines the localization of the text.
 - **text**: The localized text.
+
 
 ### users
 
@@ -52,6 +59,7 @@ Description of the fields:
 - **last_login_at**: Timestamp of user's last login.
 - **enabled**: Flag which can be used to deny a user's login.
 
+
 ### cities
 
 Model to represent a city.
@@ -62,6 +70,7 @@ Description of the fields:
 - **zip_code**: Self-explanatory
 - **key**: Identifier of the localized string to be used for the frontend.
 
+
 ### countries
 
 Model to represent a country.
@@ -69,6 +78,20 @@ Model to represent a country.
 Description of the fields:
 
 - **key**: Identifier of the localized string to be used for the frontend.
+
+
+### user_statuses
+
+A lookup table to be used within the frontend to represent the user type (Refugee, Asylum seeker or "Just arrived").
+
+Description of the fields:
+
+- **key**: Identifier of the localized string to be used for the frontend.
+
+
+
+
+
 
 
 ## Current DB Model

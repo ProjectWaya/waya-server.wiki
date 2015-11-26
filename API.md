@@ -186,9 +186,6 @@ https://[host]:[port]/api/:locale/v1/points_of_interest?filter[country]=:country
                 "longitude": 1,
                 "description": "Unfallkrankenhaus in Linz",
                 "address": "KH-Strasse 21, 4020 Linz",
-                "city": "Linz",
-                "zip": "4020",
-                "country": "Austria",
                 "phones": [
                     "+4310000000",
                     "+43664000000"
@@ -244,6 +241,18 @@ https://[host]:[port]/api/:locale/v1/points_of_interest?filter[country]=:country
                 "webaddress": "http://maybekhlinz.at"
             },
             "relationships": {
+                "city": {
+                    "data": {
+                        "id": "1",
+                        "type": "city"
+                    }
+                },
+                "country": {
+                    "data": {
+                        "id": "1",
+                        "type": "country"
+                    }
+                },
                 "tags": {
                     "data": [
                         {

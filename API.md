@@ -6,12 +6,12 @@ A client may request the roles information localized before being able to show a
 **Request for showing all available roles localized**
 
 ```
-https://[host]:[port]/api/:locale/v1/roles
+https://[host]:[port]/api/:locale/v1/user_statuses
 ```
 
 ### Example
 ```
-/api/en/v1/roles
+/api/en/v1/user_statuses
 ```
 
 **Response for a seed query:**
@@ -21,7 +21,7 @@ https://[host]:[port]/api/:locale/v1/roles
     "data": [
         {
             "id": "uuid-1",
-            "type": "role",
+            "type": "user_status",
             "attributes": {
                 "name": "asylum_seeker",
                 "key": "asylum_seeker_key"
@@ -29,7 +29,7 @@ https://[host]:[port]/api/:locale/v1/roles
         },
         {
             "id": "uuid-2",
-            "type": "role",
+            "type": "user_status",
             "attributes": {
                 "name": "refugee",
                 "key": "refugee_key"
@@ -37,7 +37,7 @@ https://[host]:[port]/api/:locale/v1/roles
         },
         {
             "id": "uuid-3",
-            "type": "role",
+            "type": "user_status",
             "attributes": {
                 "name": "just_arrived",
                 "key": "just_arrived_key"

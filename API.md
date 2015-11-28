@@ -195,6 +195,10 @@ https://[host]:[port]/api/:locale/v1/points_of_interest?filter[city]=city_key&fi
 ```
 
 ### Example
+
+* Available cities: `paris`
+* Available tags: `shelters`,`emergency_shelters`,`mino`,`trans`,`healthcare`,`contacts`, `associations`, `specialists`
+
 ```
 /api/en/v1/points_of_interest?filter[city]=paris&filter[tag]=shelter&include=tags
 ```

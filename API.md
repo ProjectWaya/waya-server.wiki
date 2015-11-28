@@ -191,7 +191,7 @@ A client may request a set of points of interest for a specific filter, without 
 
 **Request for showing all locations for a given role, city, country, main- and subcategory:**
 ```
-https://[host]:[port]/api/:locale/v1/points_of_interest?filter[country]=:country_id&filter[city]=city_id&filter[tag]=:tag_id
+https://[host]:[port]/api/:locale/v1/points_of_interest?filter[city]=city_id&filter[tag]=:tag_id
 ```
 
 ### Example

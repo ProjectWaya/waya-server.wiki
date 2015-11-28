@@ -1,8 +1,5 @@
 This page covers the current and proposed database models.
 
-
-
-
 ## Proposal for DB Model
 
 ![ ](erd_proposal.png  "Proposal for DB Model")
@@ -10,7 +7,7 @@ This page covers the current and proposed database models.
 
 ### tags
 
-Tags are a lously coupled construct to represent the following types:
+Tags are a loosely coupled construct to represent the following types:
 
 - Main categories
 - Sub categories
@@ -32,7 +29,9 @@ Description of the fields:
 - **latitude**/**longitude**: Coordinates to be used in a map.
 - **address**: The postal address.
 - **city_id**: Foreign key to the city where the POI is in.
-- **contact**: Contact information (e.g. phone, email, website, ...). Could also be separated into another table.
+- **phone**: Phone.
+- **email**: Email.
+- **website**: Website .
 - **opening_hours**: Freely definable text to inform about opening hours of the POI.
 
 
@@ -86,12 +85,6 @@ A lookup table to be used within the frontend to represent the user type (Refuge
 Description of the fields:
 
 - **key**: Identifier of the localized string to be used for the frontend.
-
-
-
-
-
-
 
 ## Current DB Model
 

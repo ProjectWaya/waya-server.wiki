@@ -1,5 +1,3 @@
-# Deploying Waya Server
-
 The heroku server hosting waya project is directly connected with the github account.
 To deploy a new version, you have to just create a new commit.
 
